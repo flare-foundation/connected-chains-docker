@@ -37,7 +37,8 @@ services:
 
   xrpl:
     container_name: xrpl
-    image: ghcr.io/flare-foundation/connected-chains-docker/xrpl-deb:3.4.1@sha256:02d9a1f6cc364b9b022beafbfff0cc65126e589c017e00e6dbdb39167640f3ea
+    # Pin the 3.5.0 registry digest after the release image is published.
+    image: ghcr.io/flare-foundation/connected-chains-docker/xrpl-deb:3.5.0
     restart: on-failure:3
     environment:
       - TZ=Europe/London
